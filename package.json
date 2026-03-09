@@ -1,0 +1,27 @@
+{
+  "name": "f1-3d-racing",
+  "version": "3.0.0",
+  "description": "F1 3D Racing Game with GLB Assets",
+  "main": "index.html",
+  "scripts": {
+    "start": "live-server --port=3000 --watch=.",
+    "dev": "live-server --port=3000 --watch=. --open=index.html",
+    "build": "echo 'No build step required'"
+  },
+  "keywords": [
+    "f1",
+    "racing",
+    "3d",
+    "game",
+    "threejs",
+    "glb"
+  ],
+  "author": "Darkstarya",
+  "license": "MIT",
+  "dependencies": {
+    "three": "^0.128.0"
+  },
+  "devDependencies": {
+    "live-server": "^1.2.2"
+  }
+}
